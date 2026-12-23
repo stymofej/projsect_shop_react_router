@@ -1,0 +1,244 @@
+:root {
+  --bg-color: #F3F1EC;
+  --card-bg: #EAE7E0;
+  --accent-color: #E84A27;
+  --text-dark: #232528;
+  --text-muted: #666A73;
+  --border-color: #D6D2C9;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-dark);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.box {
+  background-color: var(--bg-color);
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.box nav {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 900;
+  text-decoration: none;
+  color: var(--text-dark);
+  letter-spacing: -1px;
+}
+
+.logo span {
+  color: var(--accent-color);
+}
+.filters input {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  padding: 12px 20px;
+  margin-bottom: 20px;
+  font-size: 1rem;
+  font-family: inherit;
+  color: var(--text-dark);
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 30px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.filters input::placeholder {
+  color: var(--text-muted);
+}
+
+.filters input:focus {
+  border-color: var(--accent-color);
+}
+.nav_item {
+  display: flex;
+  gap: 24px;
+}
+
+.nav_item a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+.nav_item a:hover {
+  color: var(--accent-color);
+}
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Контейнер фильтров */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+/* Заголовки фильтров */
+.filter-title {
+  width: 100%;
+  margin: 20px 0 5px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+/* Кнопки фильтрации */
+.filters button {
+  padding: 10px 22px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background-color: var(--card-bg);
+  color: var(--text-dark);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Наведение */
+.filters button:hover {
+  background-color: var(--accent-color);
+  color: white;
+  border-color: var(--accent-color);
+  transform: translateY(-2px);
+}
+
+/* Активная кнопка */
+.filters button.active {
+  background-color: var(--accent-color);
+  color: white;
+  border-color: var(--accent-color);
+}
+
+/* Нажатие */
+.filters button:active {
+  transform: scale(0.96);
+}
+
+.filters button.active {
+  background-color: var(--accent-color);
+  color: #ffffff;
+  border-color: var(--accent-color);
+}
+/* Информация о товаре занимает всё свободное место,
+   поэтому блок количества и кнопка "Видалити" уходят вправо */
+.cart_info {
+    flex: 1;
+}
+
+/* Блок с кнопками - и + */
+.cart_quantity {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 10px;
+    background-color: var(--bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 30px;
+}
+
+.cart_quantity span {
+    min-width: 24px;
+    text-align: center;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+/* Круглые кнопки - и + */
+.cart_quantity button {
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--card-bg);
+    color: var(--text-dark);
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.cart_quantity button:hover {
+    background-color: var(--accent-color);
+    color: #ffffff;
+}
+
+.cart_quantity button:active {
+    transform: scale(0.9);
+}
+
+/* Кнопка "Видалити" */
+.product_delete {
+    padding: 10px 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: transparent;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.product_delete:hover {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    color: #ffffff;
+}
+/* Кнопки кошика та оформлення */
+.checkout_block button[type="submit"],
+.checkout_block a,
+.cart_total a {
+  display: block;
+  width: 100%;
+  margin-top: 15px;
+  padding: 14px;
+  border: 1px solid var(--accent-color);
+  border-radius: 8px;
+  background-color: var(--accent-color);
+  color: white;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* "Повернутися до кошика" — світла кнопка */
+.checkout_block a {
+  background-color: transparent;
+  color: var(--accent-color);
+}
+
+.cart_total {
+  margin-bottom: 25px;
+}

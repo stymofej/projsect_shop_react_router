@@ -1,0 +1,92 @@
+/* Адаптивна верстка */
+
+/* Планшет */
+@media (max-width: 900px) {
+  .advantages {
+    grid-template-columns: 1fr;
+  }
+
+  .product_layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+/* Телефон */
+@media (max-width: 600px) {
+  .page {
+    padding: 24px 16px;
+  }
+
+  /* Шапка: логотип зверху, меню під ним */
+  .box nav {
+    flex-direction: column;
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .nav_item {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  /* Головна */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    min-height: auto;
+  }
+
+  .hero_content h1 {
+    font-size: 2.2rem;
+  }
+
+  .brands {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 32px;
+    padding: 20px;
+  }
+
+  /* Заголовки */
+  .shop h1,
+  .about_text h1,
+  .contacts_info h1,
+  .checkout h1 {
+    font-size: 1.8rem;
+  }
+
+  /* Сторінка товару */
+  .product_info h1 {
+    font-size: 2rem;
+  }
+
+  .product_sizes {
+    flex-wrap: wrap;
+  }
+
+  .char_row {
+    grid-template-columns: 120px 1fr;
+  }
+
+  /* Кошик: кнопки переносяться на новий рядок */
+  .cart_item {
+    flex-wrap: wrap;
+  }
+
+  .cart_info {
+    min-width: 150px;
+  }
+
+  /* Оформлення замовлення */
+  .checkout_block {
+    padding: 16px;
+  }
+
+  .checkout_product img {
+    width: 70px;
+    height: 70px;
+  }
+}

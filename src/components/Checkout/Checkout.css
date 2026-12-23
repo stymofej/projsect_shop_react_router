@@ -1,0 +1,168 @@
+
+.checkout {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.checkout_title {
+    font-size: 2rem;
+    font-weight: 900;
+    margin-bottom: 30px;
+    letter-spacing: -1px;
+}
+
+.checkout_block {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.checkout_block h2 {
+    font-size: 1.3rem;
+    margin-bottom: 22px;
+    font-weight: 800;
+}
+
+.checkout_product {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.checkout_product:last-child {
+    border-bottom: none;
+}
+
+.checkout_product img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+    background-color: var(--bg-color);
+}
+
+.checkout_product_info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.checkout_product_info h3 {
+    font-size: 1.1rem;
+}
+
+.checkout_product_info p {
+    color: var(--text-muted);
+}
+
+.checkout_product_info strong {
+    color: var(--accent-color);
+}
+
+.checkout_block input,
+.checkout_block select {
+    display: block;
+    width: 100%;
+    padding: 14px 18px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    font-family: inherit;
+    color: var(--text-dark);
+    background-color: var(--bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.checkout_block input:focus,
+.checkout_block select:focus {
+    border-color: var(--accent-color);
+}
+
+.checkout_block input::placeholder {
+    color: var(--text-muted);
+}
+
+.checkout_block label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.checkout_total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    margin-top: 10px;
+    border-top: 1px solid var(--border-color);
+    font-size: 1.2rem;
+}
+
+.checkout_total strong {
+    color: var(--accent-color);
+    font-size: 1.5rem;
+}
+
+.checkout_summary button {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--accent-color);
+    color: white;
+    border: 1px solid var(--accent-color);
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.checkout_summary button:hover {
+    background-color: var(--text-dark);
+    border-color: var(--text-dark);
+}
+
+.checkout_summary a {
+    display: block;
+    margin-top: 18px;
+    text-align: center;
+    color: var(--text-muted);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.checkout_summary a:hover {
+    color: var(--accent-color);
+}
+/* SweetAlert2 — SHOP.CO */
+
+.shop-alert {
+    background: var(--bg-color) !important;
+    color: var(--text-dark) !important;
+    border: 1px solid var(--border-color);
+    border-radius: 16px !important;
+}
+
+.shop-alert .swal2-title {
+    color: var(--text-dark) !important;
+}
+
+.shop-alert .swal2-html-container {
+    color: var(--text-muted) !important;
+}
+
+.shop-alert .swal2-confirm {
+    background: var(--accent-color) !important;
+    color: white !important;
+    border-radius: 8px !important;
+    padding: 12px 24px !important;
+}
+
+.shop-alert .swal2-confirm:focus {
+    box-shadow: 0 0 0 3px rgba(232, 74, 39, 0.25) !important;
+}
